@@ -1,10 +1,10 @@
 {
   "pc": {
-    "version": "1.3.0",
-    "notes": "Nueva pestaña Aprender, resumen de partida con lo tuyo, límites del avión, energía, quiz, reporte de errores y actualización con un clic.",
-    "url": "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v1.3.0",
-    "zip": "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v1.3.0/TacticalMapWTSAI-v1.3.0.zip",
-    "sha256": "dd394f105a2ebd3f6fbfd6b19795b6492e4c61a6f874e407ff3828c03fe737ca"
+    "version": "1.3.1",
+    "notes": "Ayudas más discretas con interruptor general, overlay limpio, arreglos en el celular y tutorial actualizado.",
+    "url": "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v1.3.1",
+    "zip": "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v1.3.1/TacticalMapWTSAI-v1.3.1.zip",
+    "sha256": "a8cb7c0fe7be6ff52c50987f985c60831907aae66d0e0010a28d4711f82d4d3f"
   },
   "android": { "version": "1.1", "notes": "", "url": "" }
 }
