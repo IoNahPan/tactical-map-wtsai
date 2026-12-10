@@ -1,10 +1,10 @@
 {
   "pc": {
-    "version": "1.3.2",
-    "notes": "Arregla el botón Actualizar ahora y mejora la estabilidad",
-    "url": "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v1.3.2",
-    "zip": "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v1.3.2/TacticalMapWTSAI-v1.3.2.zip",
-    "sha256": "c20ae62e23cf4b40900a7b153349dd45b08501ff2b4d56f3e6106838382bc3f0"
+    "version": "1.3.3",
+    "notes": "Vibración en el celular con las alertas y reconexión automática si cambia la IP del PC",
+    "url": "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v1.3.3",
+    "zip": "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v1.3.3/TacticalMapWTSAI-v1.3.3.zip",
+    "sha256": "912e8dac0da43c5ecb83c7f10d74d33827e6bff617d4c6a8d520cc8b85151dfd"
   },
   "android": {
     "version": "1.4",
