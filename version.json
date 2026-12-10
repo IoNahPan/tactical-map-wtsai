@@ -1,10 +1,10 @@
 {
   "pc": {
-    "version": "1.3.3",
-    "notes": "Vibración en el celular con las alertas y reconexión automática si cambia la IP del PC",
-    "url": "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v1.3.3",
-    "zip": "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v1.3.3/TacticalMapWTSAI-v1.3.3.zip",
-    "sha256": "912e8dac0da43c5ecb83c7f10d74d33827e6bff617d4c6a8d520cc8b85151dfd"
+    "version": "1.3.4",
+    "notes": "Después de actualizar, la ventana muestra al tiro la versión nueva",
+    "url": "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v1.3.4",
+    "zip": "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v1.3.4/TacticalMapWTSAI-v1.3.4.zip",
+    "sha256": "71c4d76653afc3646a3a4998b0b29fbd166e2bfeac2cf79299e546690865b770"
   },
   "android": {
     "version": "1.4",
