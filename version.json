@@ -1,15 +1,15 @@
 {
-  "pc": {
-    "version": "1.3.4",
-    "notes": "Después de actualizar, la ventana muestra al tiro la versión nueva",
-    "url": "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v1.3.4",
-    "zip": "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v1.3.4/TacticalMapWTSAI-v1.3.4.zip",
-    "sha256": "71c4d76653afc3646a3a4998b0b29fbd166e2bfeac2cf79299e546690865b770"
-  },
-  "android": {
-    "version": "1.5",
-    "notes": "Se actualiza sola desde el aviso, se reconecta si cambia la IP del PC, vibra con las alertas y tiene modo de pantalla tenue para ahorrar batería.",
-    "url": "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/android-v1.5",
-    "apk": "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/android-v1.5/TacticalMapWTSAI-android-1.5.apk"
-  }
+    "pc":  {
+               "version":  "1.3.5",
+               "notes":  "Escribe aqui en una linea que trae la version",
+               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v1.3.5",
+               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v1.3.5/TacticalMapWTSAI-v1.3.5.zip",
+               "sha256":  "af4f3a0ff74b5270127d4208dc251099dd410cb3f24ac9c5bfa2fd4ae4aa0fd9"
+           },
+    "android":  {
+                    "version":  "1.5",
+                    "notes":  "Se actualiza sola desde el aviso, se reconecta si cambia la IP del PC, vibra con las alertas y tiene modo de pantalla tenue para ahorrar batería.",
+                    "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/android-v1.5",
+                    "apk":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/android-v1.5/TacticalMapWTSAI-android-1.5.apk"
+                }
 }
