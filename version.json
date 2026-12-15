@@ -1,10 +1,10 @@
 {
     "pc":  {
-               "version":  "1.3.9",
-               "notes":  "La ruta del mapa ahora se ve igual en el PC, el MFD y el teléfono; repeticiones más livianas en batallas grandes. | EN: Your map route now syncs between PC, MFD and phone; lighter replays in big battles.",
-               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v1.3.9",
-               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v1.3.9/TacticalMapWTSAI-v1.3.9.zip",
-               "sha256":  "76344e6398ff93719742fb19ea66acaac702a570ced9e040236f945d905a0b78"
+               "version":  "1.4.1",
+               "notes":  "Ruta automática a «Mi marca» y edición de la ruta por tramos en el MFD; alertas menos invasivas (aviso grande solo 4 s, luego una línea chica) y combustible según los minutos que te quedan; horizonte estimado para aviones que no lo publican (como el Eurofighter). | EN: Automatic route to “My mark” and route editing by legs on the MFD; less intrusive alerts (big notice for 4 s, then a small line) and fuel alerts based on minutes left; estimated attitude for aircraft that do not publish it (like the Eurofighter).",
+               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v1.4.1",
+               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v1.4.1/TacticalMapWTSAI-v1.4.1.zip",
+               "sha256":  "e2ad370420423e1cfebaceaec3573ff9145b6def3c5d33035612c98e43e58ea4"
            },
     "android":  {
                     "version":  "1.5",
