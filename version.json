@@ -1,10 +1,10 @@
 {
     "pc":  {
-               "version":  "1.4.1",
-               "notes":  "Ruta automática a «Mi marca» y edición de la ruta por tramos en el MFD; alertas menos invasivas (aviso grande solo 4 s, luego una línea chica) y combustible según los minutos que te quedan; horizonte estimado para aviones que no lo publican (como el Eurofighter). | EN: Automatic route to “My mark” and route editing by legs on the MFD; less intrusive alerts (big notice for 4 s, then a small line) and fuel alerts based on minutes left; estimated attitude for aircraft that do not publish it (like the Eurofighter).",
-               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v1.4.1",
-               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v1.4.1/TacticalMapWTSAI-v1.4.1.zip",
-               "sha256":  "e2ad370420423e1cfebaceaec3573ff9145b6def3c5d33035612c98e43e58ea4"
+               "version":  "1.5.0",
+               "notes":  "Repeticiones en modo cine con video para TikTok, caja negra y mapas de calor; copiloto a distancia: invita a un amigo con un enlace (también por Tailscale) para que vea tu MFD y apriete solo los botones que tú habilites; escuadrón conectado; nuevas ayudas de vuelo en el MFD (Ps, mejor giro, indicador AoA, ILS, CCRP solo si la wiki lo confirma); menú de ruta, deshacer, notificaciones y opción de abrir el programa junto con War Thunder. | EN: Cinematic replays with TikTok-ready video, black box and heat maps; remote copilot: invite a friend with a link (Tailscale works too) to see your MFD and press only the buttons you allow; linked squad; new MFD flight aids (Ps, best turn, AoA indexer, ILS, CCRP only when the wiki confirms it); route menu, undo, notifications and an option to open the program together with War Thunder.",
+               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v1.5.0",
+               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v1.5.0/TacticalMapWTSAI-v1.5.0.zip",
+               "sha256":  "7ac0dadc5dc3a69389134dcd610447c1034babbd2d542c478586ffb7f664a4b9"
            },
     "android":  {
                     "version":  "1.5",
