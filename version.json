@@ -1,10 +1,10 @@
 {
     "pc":  {
-               "version":  "1.6.0",
-               "notes":  "ANTES de actualizar: si usas «Abrir con War Thunder», apágalo (Ajustes → Acerca de). | BEFORE updating: turn off “Open with War Thunder”. NUEVO: modo demostración, bajas y récords bien contados, sin alarmas repetidas y más seguridad. | NEW: demo mode, correct kill counts, no repeated alarms, safer.",
-               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v1.6.0",
-               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v1.6.0/TacticalMapWTSAI-v1.6.0.zip",
-               "sha256":  "86fbe01b89e3d8b8fdc4ca5a90d50e21934ea4c1637c57f4f18784286e784dda"
+               "version":  "1.6.1",
+               "notes":  "ANTES de actualizar: si usas «Abrir con War Thunder» y vienes de la 1.5.0, apágalo (Ajustes → Acerca de). | If you use “Open with War Thunder” on 1.5.0, turn it off BEFORE updating. NUEVO: overlay más fluido al girar. | NEW: smoother overlay when turning.",
+               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v1.6.1",
+               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v1.6.1/TacticalMapWTSAI-v1.6.1.zip",
+               "sha256":  "9e23e55811b1a3c42f1dec3473a68874d395763307cb410c47b7a8e547af6473"
            },
     "android":  {
                     "version":  "1.5",
