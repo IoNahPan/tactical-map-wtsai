@@ -1,10 +1,10 @@
 {
     "pc":  {
-               "version":  "1.5.0",
-               "notes":  "Repeticiones en modo cine con video para TikTok, caja negra y mapas de calor; copiloto a distancia: invita a un amigo con un enlace (también por Tailscale) para que vea tu MFD y apriete solo los botones que tú habilites; escuadrón conectado; nuevas ayudas de vuelo en el MFD (Ps, mejor giro, indicador AoA, ILS, CCRP solo si la wiki lo confirma); menú de ruta, deshacer, notificaciones y opción de abrir el programa junto con War Thunder. | EN: Cinematic replays with TikTok-ready video, black box and heat maps; remote copilot: invite a friend with a link (Tailscale works too) to see your MFD and press only the buttons you allow; linked squad; new MFD flight aids (Ps, best turn, AoA indexer, ILS, CCRP only when the wiki confirms it); route menu, undo, notifications and an option to open the program together with War Thunder.",
-               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v1.5.0",
-               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v1.5.0/TacticalMapWTSAI-v1.5.0.zip",
-               "sha256":  "7ac0dadc5dc3a69389134dcd610447c1034babbd2d542c478586ffb7f664a4b9"
+               "version":  "1.6.0",
+               "notes":  "ANTES de actualizar: si usas «Abrir con War Thunder», apágalo (Ajustes → Acerca de). | BEFORE updating: turn off “Open with War Thunder”. NUEVO: modo demostración, bajas y récords bien contados, sin alarmas repetidas y más seguridad. | NEW: demo mode, correct kill counts, no repeated alarms, safer.",
+               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v1.6.0",
+               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v1.6.0/TacticalMapWTSAI-v1.6.0.zip",
+               "sha256":  "86fbe01b89e3d8b8fdc4ca5a90d50e21934ea4c1637c57f4f18784286e784dda"
            },
     "android":  {
                     "version":  "1.5",
