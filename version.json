@@ -1,10 +1,10 @@
 {
     "pc":  {
-               "version":  "1.6.1",
-               "notes":  "ANTES de actualizar: si usas «Abrir con War Thunder» y vienes de la 1.5.0, apágalo (Ajustes → Acerca de). | If you use “Open with War Thunder” on 1.5.0, turn it off BEFORE updating. NUEVO: overlay más fluido al girar. | NEW: smoother overlay when turning.",
-               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v1.6.1",
-               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v1.6.1/TacticalMapWTSAI-v1.6.1.zip",
-               "sha256":  "9e23e55811b1a3c42f1dec3473a68874d395763307cb410c47b7a8e547af6473"
+               "version":  "1.7.0",
+               "notes":  "NUEVO: pincel para dibujar en el mapa con tu escuadrón, Tacview, Discord, panel para OBS y retos semanales. Si vienes de la 1.5.0, apaga «Abrir con War Thunder» ANTES de actualizar. | NEW: squad brush, Tacview, Discord, OBS panel, weekly challenges.",
+               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v1.7.0",
+               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v1.7.0/TacticalMapWTSAI-v1.7.0.zip",
+               "sha256":  "e7f0d3154a5b12080e6735b6d3068d56dcc5040739b7ca9336c8f63d775e0407"
            },
     "android":  {
                     "version":  "1.5",
