@@ -1,10 +1,10 @@
 {
     "pc":  {
-               "version":  "1.7.0",
-               "notes":  "NUEVO: pincel para dibujar en el mapa con tu escuadrón, Tacview, Discord, panel para OBS y retos semanales. Si vienes de la 1.5.0, apaga «Abrir con War Thunder» ANTES de actualizar. | NEW: squad brush, Tacview, Discord, OBS panel, weekly challenges.",
-               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v1.7.0",
-               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v1.7.0/TacticalMapWTSAI-v1.7.0.zip",
-               "sha256":  "e7f0d3154a5b12080e6735b6d3068d56dcc5040739b7ca9336c8f63d775e0407"
+               "version":  "2.0.0",
+               "notes":  "NUEVO 2.0: Modo Hangar completo: Mi semana, Mis vehículos, compara partidas como fantasmas, Sala de briefing con tu escuadrón y Banco de amenazas. | NEW 2.0: full Hangar mode with ghosts, briefing and more.",
+               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v2.0.0",
+               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v2.0.0/TacticalMapWTSAI-v2.0.0.zip",
+               "sha256":  "07b8ed5f3984177e52ca988d22a03a28aa8d100fb035815d6ea2e31c3deb4c80"
            },
     "android":  {
                     "version":  "1.5",
