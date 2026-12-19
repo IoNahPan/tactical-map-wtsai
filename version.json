@@ -1,10 +1,10 @@
 {
     "pc":  {
-               "version":  "2.0.0",
-               "notes":  "NUEVO 2.0: Modo Hangar completo: Mi semana, Mis vehículos, compara partidas como fantasmas, Sala de briefing con tu escuadrón y Banco de amenazas. | NEW 2.0: full Hangar mode with ghosts, briefing and more.",
-               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v2.0.0",
-               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v2.0.0/TacticalMapWTSAI-v2.0.0.zip",
-               "sha256":  "07b8ed5f3984177e52ca988d22a03a28aa8d100fb035815d6ea2e31c3deb4c80"
+               "version":  "2.0.1",
+               "notes":  "2.0.1: Modo Hangar completo: Mi semana, Mis vehículos, compara partidas como fantasmas, Sala de briefing con tu escuadrón y Banco de amenazas. | NEW 2.0: full Hangar mode with ghosts, briefing and more.",
+               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v2.0.1",
+               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v2.0.1/TacticalMapWTSAI-v2.0.1.zip",
+               "sha256":  "9e15dac1396986d7a8b4fa3c45d14832df5b1dda43603b305cd9c2d6fde864c5"
            },
     "android":  {
                     "version":  "1.5",
