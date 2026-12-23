@@ -1,10 +1,10 @@
 {
     "pc":  {
-               "version":  "2.0.1",
-               "notes":  "2.0.1: Modo Hangar completo: Mi semana, Mis vehículos, compara partidas como fantasmas, Sala de briefing con tu escuadrón y Banco de amenazas. | NEW 2.0: full Hangar mode with ghosts, briefing and more.",
-               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v2.0.1",
-               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v2.0.1/TacticalMapWTSAI-v2.0.1.zip",
-               "sha256":  "9e15dac1396986d7a8b4fa3c45d14832df5b1dda43603b305cd9c2d6fde864c5"
+               "version":  "2.2.6",
+               "notes":  "2.2.6: en barco o submarino tu vehículo aparece desde el primer segundo (tu último barco como «probable» o el que elijas con 🚢 Voy en…) y la repetición se corrige sola con el nombre confirmado; además, en la repetición 3D, quién te destruyó y desde dónde, y un resumen más completo. Incluye la 2.2.5: menos impacto en el ping y la pérdida de paquetes. | NEW 2.2.6: your ship or submarine shows from the first second (last ship as \"probable\" or pick it with 🚢 I\u0027m in…) and the replay is corrected afterwards; plus who destroyed you and from where, and a richer summary in the 3D replay. Includes 2.2.5: less impact on ping and packet loss.",
+               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v2.2.6",
+               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v2.2.6/TacticalMapWTSAI-v2.2.6.zip",
+               "sha256":  "36f58e64065a9c62a88da0c53288d06e1417664be4108fd7c175615b034d5577"
            },
     "android":  {
                     "version":  "1.5",
