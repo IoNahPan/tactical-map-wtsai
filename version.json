@@ -1,10 +1,10 @@
 {
     "pc":  {
-               "version":  "2.2.6",
-               "notes":  "2.2.6: en barco o submarino tu vehículo aparece desde el primer segundo (tu último barco como «probable» o el que elijas con 🚢 Voy en…) y la repetición se corrige sola con el nombre confirmado; además, en la repetición 3D, quién te destruyó y desde dónde, y un resumen más completo. Incluye la 2.2.5: menos impacto en el ping y la pérdida de paquetes. | NEW 2.2.6: your ship or submarine shows from the first second (last ship as \"probable\" or pick it with 🚢 I\u0027m in…) and the replay is corrected afterwards; plus who destroyed you and from where, and a richer summary in the 3D replay. Includes 2.2.5: less impact on ping and packet loss.",
-               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v2.2.6",
-               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v2.2.6/TacticalMapWTSAI-v2.2.6.zip",
-               "sha256":  "36f58e64065a9c62a88da0c53288d06e1417664be4108fd7c175615b034d5577"
+               "version":  "2.2.8",
+               "notes":  "2.2.8: el overlay ya no se congela con el juego al frente, el 3D del Hangar sigue nítido y fluido, y el mapa ya no desaparece en batalla. Incluye la 2.2.7. | NEW 2.2.8: the overlay no longer freezes with the game in front, the Hangar 3D stays sharp and smooth, and the map no longer disappears in battle. Includes 2.2.7.",
+               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v2.2.8",
+               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v2.2.8/TacticalMapWTSAI-v2.2.8.zip",
+               "sha256":  "fc8911937ce1bd4dc8de9646120195cd08e75ccb5c618f02c5c7745d4801d99e"
            },
     "android":  {
                     "version":  "1.5",
