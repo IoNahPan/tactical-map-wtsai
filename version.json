@@ -1,10 +1,10 @@
 {
     "pc":  {
-               "version":  "2.2.8",
-               "notes":  "2.2.8: el overlay ya no se congela con el juego al frente, el 3D del Hangar sigue nítido y fluido, y el mapa ya no desaparece en batalla. Incluye la 2.2.7. | NEW 2.2.8: the overlay no longer freezes with the game in front, the Hangar 3D stays sharp and smooth, and the map no longer disappears in battle. Includes 2.2.7.",
-               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v2.2.8",
-               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v2.2.8/TacticalMapWTSAI-v2.2.8.zip",
-               "sha256":  "fc8911937ce1bd4dc8de9646120195cd08e75ccb5c618f02c5c7745d4801d99e"
+               "version":  "2.2.9",
+               "notes":  "2.2.9: guías interactivas que te enseñan cada parte la primera vez que entras. El Hangar ahora enseña los mapas: rutas de los vehículos, notas, repaso, recorrer tu plan y compartir con amigos. Tus mapas guardados ya no se pierden al borrar la carpeta del programa. | NEW 2.2.9: interactive guides that teach you each part the first time you open it. The Hangar now teaches you the maps: vehicle routes, notes, quiz, follow your plan and share with friends. Your saved maps are no longer lost when you delete the program folder.",
+               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v2.2.9",
+               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v2.2.9/TacticalMapWTSAI-v2.2.9.zip",
+               "sha256":  "fd98c5e45596ed5991389d7b6cc9dd3378baf99180669fa13d54db17fd77380d"
            },
     "android":  {
                     "version":  "1.5",
