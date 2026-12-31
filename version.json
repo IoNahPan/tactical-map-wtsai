@@ -1,10 +1,10 @@
 {
     "pc":  {
-               "version":  "2.2.9",
-               "notes":  "2.2.9: guías interactivas que te enseñan cada parte la primera vez que entras. El Hangar ahora enseña los mapas: rutas de los vehículos, notas, repaso, recorrer tu plan y compartir con amigos. Tus mapas guardados ya no se pierden al borrar la carpeta del programa. | NEW 2.2.9: interactive guides that teach you each part the first time you open it. The Hangar now teaches you the maps: vehicle routes, notes, quiz, follow your plan and share with friends. Your saved maps are no longer lost when you delete the program folder.",
-               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v2.2.9",
-               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v2.2.9/TacticalMapWTSAI-v2.2.9.zip",
-               "sha256":  "fd98c5e45596ed5991389d7b6cc9dd3378baf99180669fa13d54db17fd77380d"
+               "version":  "2.3.0",
+               "notes":  "2.3.0: Duelo 3D en el Hangar para probar tu avión contra otro y dar órdenes en plena pelea. Reloj alrededor de tu avión y aviso por hora para tu escuadra. Minijuego «Las horas», ayudas de vuelo, «Qué me puede tocar» y mejoras en el celular. | NEW 2.3.0: 3D Duel in the Hangar to try your aircraft against another and give orders mid-fight. Clock around your aircraft and clock callouts for your squad. “Clock calls” minigame, flight aids, “What I can face” and a better phone layout.",
+               "url":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/tag/v2.3.0",
+               "zip":  "https://github.com/IoNahPan/tactical-map-wtsai/releases/download/v2.3.0/TacticalMapWTSAI-v2.3.0.zip",
+               "sha256":  "18167998e82d8df344b632c2bf06c2ba734ae76b5447b81fcc6b6415357681d2"
            },
     "android":  {
                     "version":  "1.5",
